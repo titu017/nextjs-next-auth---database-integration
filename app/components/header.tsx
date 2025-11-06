@@ -1,7 +1,6 @@
 // components/Header.tsx
 "use client";
 
-
 import { useEffect, useState } from "react";
 import Link from "next/link";
 // If you prefer next/image, add readymadeui.com to next.config.js images.domains
@@ -117,7 +116,7 @@ export default function Header() {
         {/* Right side actions */}
         <div className="flex max-lg:ml-auto space-x-4">
           <Link
-            href="/login"
+            href="/api/auth/signin"
             className="px-4 py-2 text-sm rounded-full font-medium tracking-wide text-slate-900 border border-gray-400 bg-transparent hover:bg-gray-50 transition-all"
           >
             Login
